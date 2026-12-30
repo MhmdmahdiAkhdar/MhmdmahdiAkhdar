@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#040614"/>
+    <stop offset=".55" stop-color="#070b22"/>
+    <stop offset="1" stop-color="#0b0922"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#080d25"/>
+    <stop offset="1" stop-color="#060a1e"/>
+  </linearGradient>
+  <radialGradient id="coreGlow">
+    <stop offset="0" stop-color="#5eead4" stop-opacity=".45"/>
+    <stop offset=".55" stop-color="#5eead4" stop-opacity=".1"/>
+    <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="stripClip"><rect x="40" y="196" width="820" height="36" rx="9"/></clipPath>
+  <clipPath id="heroClip"><rect x="1" y="1" width="898" height="246" rx="18"/></clipPath>
+  <clipPath id="coreClip"><rect x="1" y="1" width="298" height="158" rx="20"/></clipPath>
+</defs>
+<style><![CDATA[
+  .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+  .mono{font-family:'Cascadia Code','SF Mono',Consolas,Menlo,monospace}
+  @keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes pop{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.35)}100%{opacity:1;transform:scale(1)}}
+  @keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes typeout{from{transform:translateX(0)}to{transform:translateX(372px)}}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  @keyframes star{0%{opacity:0}20%{opacity:.9}45%{opacity:.28}70%{opacity:.8}100%{opacity:.45}}
+  @keyframes ringdraw{from{opacity:0;stroke-dashoffset:160}to{opacity:1;stroke-dashoffset:0}}
+  @keyframes linegrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  .up{animation:up .6s cubic-bezier(.2,.7,.2,1) both}
+  .fade{animation:fade .6s ease both}
+  .pop{transform-box:fill-box;transform-origin:center;animation:pop .65s cubic-bezier(.2,.8,.2,1) both}
+  .ln{animation:draw .8s cubic-bezier(.3,.7,.3,1) both}
+  .bar{transform-box:fill-box;transform-origin:0 50%;animation:grow .95s cubic-bezier(.2,.8,.2,1) both}
+  .cover{animation:typeout 1.05s steps(36,end) both}
+  .caret{animation:blink .9s linear 3 both}
+  .star{animation:star 2.2s ease-in-out both}
+  .ring{animation:ringdraw 1.1s ease both}
+  .line{transform-box:fill-box;transform-origin:0 50%;animation:linegrow .7s cubic-bezier(.2,.8,.2,1) both}
+]]></style>
+<rect x="1" y="1" width="898" height="246" rx="18" fill="url(#bg)" stroke="#27346b" stroke-width="1.5"/>
+<g clip-path="url(#heroClip)"><circle cx="760" cy="150" r="190" fill="#3b6cff" opacity=".08"/><circle cx="110" cy="215" r="160" fill="#8b5cf6" opacity=".07"/></g>
+<path d="M1 48H899" stroke="#1c2758"/>
+<circle cx="28" cy="24" r="5" fill="#ff5f6d" opacity=".9"/>
+<circle cx="48" cy="24" r="5" fill="#ffc46b" opacity=".9"/>
+<circle cx="68" cy="24" r="5" fill="#4dd6a8" opacity=".9"/>
+<text x="450" y="29" class="mono" font-size="11" fill="#7f8cc2" font-weight="400" text-anchor="middle" letter-spacing="1.2">akhdar@orbit: ~/profile.sys</text>
+<text x="870" y="29" class="mono" font-size="10" fill="#4f5b93" font-weight="400" text-anchor="end">TTY-01</text>
+<text x="40" y="82" class="mono fade" font-size="11" fill="#5eead4" letter-spacing="2" style="animation-delay:.05s">01 — IDENTITY</text>
+<g class="fade" style="animation-delay:.1s"><rect x="738" y="64" width="122" height="26" rx="13" fill="#5eead4" fill-opacity=".08" stroke="#5eead4" stroke-opacity=".5"/><text x="799" y="81" class="mono" font-size="10" fill="#b7fff0" font-weight="400" text-anchor="middle" letter-spacing="1">PORTFOLIO ↗</text></g>
+<text x="40" y="128" class="sans up" font-size="40" fill="#f4f7ff" font-weight="800" letter-spacing="-.5" style="animation-delay:.1s">Mohammad Mahdi Akhdar</text>
+<text x="40" y="156" class="sans up" font-size="18" fill="#9fb0ff" font-weight="600" style="animation-delay:.25s">Full-stack developer</text>
+<text x="40" y="180" class="sans up" font-size="12.5" fill="#7481bd" style="animation-delay:.36s">Computer &amp; Communications Engineering student · Antonine University</text>
+<g clip-path="url(#stripClip)">
+<rect x="40" y="196" width="820" height="36" rx="9" fill="#070c22" stroke="#1e2b5e"/>
+<text x="58" y="219" class="mono fade" font-size="13" fill="#5eead4" style="animation-delay:.4s">mohammad@orbit:~$ </text>
+<text x="214" y="219" class="mono fade" font-size="13" fill="#dfe6ff" style="animation-delay:.4s">building practical software, end to end.</text>
+<rect x="522" y="206" width="2" height="16" fill="#5eead4" class="caret" style="animation-delay:1.9s"/>
+<rect x="210" y="197" width="372" height="34" fill="#070c22" class="cover" style="animation-delay:.55s"/>
+</g>
+</svg>

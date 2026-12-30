@@ -16,6 +16,7 @@
   </radialGradient>
   <clipPath id="stripClip"><rect x="40" y="196" width="820" height="36" rx="9"/></clipPath>
   <clipPath id="heroClip"><rect x="1" y="1" width="898" height="246" rx="18"/></clipPath>
+  <clipPath id="coreClip"><rect x="1" y="1" width="298" height="158" rx="20"/></clipPath>
 </defs>
 <style><![CDATA[
   .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
@@ -59,13 +60,11 @@
 <text x="190" y="22" class="mono" font-size="11" fill="#6ea8ff" font-weight="400" text-anchor="end">↗</text>
 <ellipse cx="102" cy="62" rx="62" ry="23" fill="none" stroke="#33437f" stroke-width="1" class="fade" style="animation-delay:.08s"/>
 <ellipse cx="102" cy="62" rx="42" ry="14" fill="none" stroke="#6ea8ff" stroke-opacity=".35" stroke-width=".9" stroke-dasharray="2 5" class="ring" style="animation-delay:.14s"/>
-<g class="fade" style="animation-delay:.1s"><circle cx="102" cy="62" r="32" fill="#6ea8ff" opacity=".1"/><circle cx="102" cy="62" r="25" fill="#6ea8ff" opacity=".16"/></g>
-<g class="pop" style="animation-delay:.16s"><circle cx="102" cy="62" r="21" fill="#070b22" stroke="#6ea8ff" stroke-width="1.8"/><circle cx="102" cy="62" r="26" fill="none" stroke="#6ea8ff" stroke-opacity=".45" stroke-width="1"/></g>
-<path d="M102 35 L104.6 40 L110 42.6 L104.6 45.2 L102 50 L99.4 45.2 L94 42.6 L99.4 40 Z" fill="#6ea8ff" opacity=".85" class="fade" style="animation-delay:.34s"/>
-<text x="102" y="67.5" class="sans pop" font-size="17" fill="#6ea8ff" font-weight="800" text-anchor="middle" letter-spacing=".5" style="animation-delay:.22s">MM</text>
+<g class="fade" style="animation-delay:.1s"><circle cx="102" cy="62" r="32" fill="#6ea8ff" opacity=".1"/><circle cx="102" cy="62" r="22" fill="#6ea8ff" opacity=".16"/></g>
+<path d="M102 36 L107 55 L126 62 L107 69 L102 88 L97 69 L78 62 L97 55 Z" fill="#6ea8ff" stroke="#060a1e" stroke-width="1" class="pop" style="animation-delay:.16s"/>
+<path d="M102 51 L105 59 L113 62 L105 65 L102 73 L99 65 L91 62 L99 59 Z" fill="#ffffff" opacity=".9" class="fade" style="animation-delay:.3s"/>
 <circle cx="40" cy="62" r="2.6" fill="#6ea8ff" opacity=".85" class="fade" style="animation-delay:.38s"/>
 <circle cx="164" cy="62" r="2.2" fill="#6ea8ff" opacity=".6" class="fade" style="animation-delay:.48s"/>
-<circle cx="102" cy="39" r="1.7" fill="#ffffff" opacity=".65" class="fade" style="animation-delay:.55s"/>
 <text x="102" y="103" class="sans fade" font-size="15" fill="#f4f7ff" font-weight="700" text-anchor="middle" style="animation-delay:.28s">portfolio</text>
 <text x="102" y="118" class="mono fade" font-size="9.5" fill="#7f8dc4" text-anchor="middle" style="animation-delay:.36s">React · Vite</text>
 </svg>

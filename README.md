@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://mhmdmahdiakhdar.github.io/">
-    <img src="./assets/orbit/hero.svg" width="900" alt="Mohammad Mahdi Akhdar — full-stack developer — open portfolio">
+    <img src="./assets/orbit/hero-profile.svg" width="900" alt="Mohammad Mahdi Akhdar — full-stack developer — open portfolio">
   </a>
 </p>
 
@@ -12,7 +12,11 @@
 <p align="center">
   <a href="https://github.com/MhmdmahdiAkhdar/Nexus"><img src="./assets/orbit/star-nexus.svg" width="200" alt="Nexus star — TypeScript and C# repository"></a>
   <a href="https://github.com/MhmdmahdiAkhdar/cinematev2"><img src="./assets/orbit/star-cinematev2.svg" width="200" alt="cinematev2 star — JavaScript and EJS repository"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/MhmdmahdiAkhdar/POS-"><img src="./assets/orbit/star-pos.svg" width="200" alt="POS- star — Java repository"></a>
+  <a name="galaxy-core"><img src="./assets/orbit/galaxy-core.svg" width="300" alt="MM — galaxy core"></a>
   <a href="https://github.com/MhmdmahdiAkhdar/AI-Insites"><img src="./assets/orbit/star-ai-insites.svg" width="200" alt="AI-Insites star — HTML, CSS and JavaScript repository"></a>
 </p>
 
