@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<p align="center"><img src="./assets/orbit/section-galaxy.svg" width="900" alt="Repo galaxy"></p>
+<p align="center"><a href="#repo-galaxy"><img src="./assets/orbit/section-galaxy.svg" width="900" alt="Repo galaxy"></a></p>
 
 <p align="center">
   <a href="https://github.com/MhmdmahdiAkhdar/Nexus"><img src="./assets/orbit/star-nexus.svg" width="200" alt="Nexus star — TypeScript and C# repository"></a>
@@ -22,7 +22,7 @@
   <a href="https://github.com/MhmdmahdiAkhdar/MhmdmahdiAkhdar"><img src="./assets/orbit/star-profile.svg" width="200" alt="Profile star — profile README repository"></a>
 </p>
 
-<p align="center"><img src="./assets/orbit/section-projects.svg" width="900" alt="Featured projects"></p>
+<p align="center"><a href="#featured-projects"><img src="./assets/orbit/section-projects.svg" width="900" alt="Featured projects"></a></p>
 
 <p align="center">
   <a href="https://github.com/MhmdmahdiAkhdar/Nexus"><img src="./assets/orbit/project-nexus.svg" width="420" alt="Nexus — sole developer — internal portal for managing IDS's fintech product catalog, client deployments and environments"></a>
@@ -34,20 +34,20 @@
   <a href="https://github.com/Ramykhb/CareConnect"><img src="./assets/orbit/project-careconnect.svg" width="420" alt="CareConnect — co-developer with Ramykhb — two ASP.NET Core MVC apps for pet and babysitting bookings"></a>
 </p>
 
-<p align="center"><img src="./assets/orbit/section-langs.svg" width="900" alt="Language array"></p>
+<p align="center"><a href="#language-array"><img src="./assets/orbit/section-langs.svg" width="900" alt="Language array"></a></p>
 
 <p align="center">
-  <img src="./assets/orbit/lang-typescript.svg" width="900" alt="TypeScript 34.0%"><br>
-  <img src="./assets/orbit/lang-html.svg" width="900" alt="HTML 18.5%"><br>
-  <img src="./assets/orbit/lang-csharp.svg" width="900" alt="C# 11.6%"><br>
-  <img src="./assets/orbit/lang-javascript.svg" width="900" alt="JavaScript 12.0%"><br>
-  <img src="./assets/orbit/lang-java.svg" width="900" alt="Java 9.9%"><br>
-  <img src="./assets/orbit/lang-css.svg" width="900" alt="CSS 7.7%"><br>
-  <img src="./assets/orbit/lang-ejs.svg" width="900" alt="EJS 3.5%"><br>
-  <img src="./assets/orbit/lang-cpp.svg" width="900" alt="C++ 2.9%">
+  <a href="#lang-typescript"><img src="./assets/orbit/lang-typescript.svg" width="900" alt="TypeScript 34.0%"></a><br>
+  <a href="#lang-html"><img src="./assets/orbit/lang-html.svg" width="900" alt="HTML 18.5%"></a><br>
+  <a href="#lang-csharp"><img src="./assets/orbit/lang-csharp.svg" width="900" alt="C# 11.6%"></a><br>
+  <a href="#lang-javascript"><img src="./assets/orbit/lang-javascript.svg" width="900" alt="JavaScript 12.0%"></a><br>
+  <a href="#lang-java"><img src="./assets/orbit/lang-java.svg" width="900" alt="Java 9.9%"></a><br>
+  <a href="#lang-css"><img src="./assets/orbit/lang-css.svg" width="900" alt="CSS 7.7%"></a><br>
+  <a href="#lang-ejs"><img src="./assets/orbit/lang-ejs.svg" width="900" alt="EJS 3.5%"></a><br>
+  <a href="#lang-cpp"><img src="./assets/orbit/lang-cpp.svg" width="900" alt="C++ 2.9%"></a>
 </p>
 
-<p align="center"><img src="./assets/orbit/section-contact.svg" width="900" alt="Transmission"></p>
+<p align="center"><a href="#transmission"><img src="./assets/orbit/section-contact.svg" width="900" alt="Transmission"></a></p>
 
 <p align="center">
   <a href="https://mhmdmahdiakhdar.github.io/"><img src="./assets/orbit/contact-portfolio.svg" width="200" alt="Portfolio"></a>
