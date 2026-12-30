@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://github.com/MhmdmahdiAkhdar/POS-"><img src="./assets/orbit/star-pos.svg" width="200" alt="POS- star — Java repository"></a>
-  <a name="galaxy-core"><img src="./assets/orbit/galaxy-core.svg" width="300" alt="MM — galaxy core"></a>
+  <a name="galaxy-core"><img src="./assets/orbit/galaxy-core-m.svg" width="300" alt="M — galaxy core"></a>
   <a href="https://github.com/MhmdmahdiAkhdar/AI-Insites"><img src="./assets/orbit/star-ai-insites.svg" width="200" alt="AI-Insites star — HTML, CSS and JavaScript repository"></a>
 </p>
 
