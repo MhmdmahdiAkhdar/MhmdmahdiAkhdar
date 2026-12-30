@@ -48,6 +48,5 @@
 <text x="296" y="26.5" class="mono" font-size="11.5" fill="#f472b6" font-weight="400" text-anchor="end">2.9%</text>
 <rect x="318" y="18" width="482" height="8" rx="4" fill="#131b3e"/>
 <rect x="318" y="18" width="13.8" height="8" rx="4" fill="#f472b6" class="bar" style="animation-delay:0.71s"/>
-<text x="840" y="26.5" class="mono" font-size="11" fill="#6f7fae" font-weight="400" text-anchor="end">↗</text>
 </g>
 </svg>

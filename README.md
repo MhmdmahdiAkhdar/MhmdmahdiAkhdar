@@ -37,14 +37,14 @@
 <p align="center"><img src="./assets/orbit/section-langs.svg" width="900" alt="Language array"></p>
 
 <p align="center">
-  <a href="https://github.com/MhmdmahdiAkhdar/Nexus"><img src="./assets/orbit/lang-typescript.svg" width="900" alt="TypeScript 34.0% — open Nexus"></a><br>
-  <a href="https://github.com/MhmdmahdiAkhdar/AI-Insites"><img src="./assets/orbit/lang-html.svg" width="900" alt="HTML 18.5% — open AI-Insites"></a><br>
-  <a href="https://github.com/MhmdmahdiAkhdar/Nexus"><img src="./assets/orbit/lang-csharp.svg" width="900" alt="C# 11.6% — open Nexus"></a><br>
-  <a href="https://github.com/MhmdmahdiAkhdar/cinematev2"><img src="./assets/orbit/lang-javascript.svg" width="900" alt="JavaScript 12.0% — open cinematev2"></a><br>
-  <a href="https://github.com/MhmdmahdiAkhdar/POS-"><img src="./assets/orbit/lang-java.svg" width="900" alt="Java 9.9% — open POS-"></a><br>
-  <a href="https://github.com/MhmdmahdiAkhdar/cinematev2"><img src="./assets/orbit/lang-css.svg" width="900" alt="CSS 7.7% — open cinematev2"></a><br>
-  <a href="https://github.com/MhmdmahdiAkhdar/cinematev2"><img src="./assets/orbit/lang-ejs.svg" width="900" alt="EJS 3.5% — open cinematev2"></a><br>
-  <a href="https://github.com/MhmdmahdiAkhdar/Data-Banking"><img src="./assets/orbit/lang-cpp.svg" width="900" alt="C++ 2.9% — open Data-Banking"></a>
+  <img src="./assets/orbit/lang-typescript.svg" width="900" alt="TypeScript 34.0%"><br>
+  <img src="./assets/orbit/lang-html.svg" width="900" alt="HTML 18.5%"><br>
+  <img src="./assets/orbit/lang-csharp.svg" width="900" alt="C# 11.6%"><br>
+  <img src="./assets/orbit/lang-javascript.svg" width="900" alt="JavaScript 12.0%"><br>
+  <img src="./assets/orbit/lang-java.svg" width="900" alt="Java 9.9%"><br>
+  <img src="./assets/orbit/lang-css.svg" width="900" alt="CSS 7.7%"><br>
+  <img src="./assets/orbit/lang-ejs.svg" width="900" alt="EJS 3.5%"><br>
+  <img src="./assets/orbit/lang-cpp.svg" width="900" alt="C++ 2.9%">
 </p>
 
 <p align="center"><img src="./assets/orbit/section-contact.svg" width="900" alt="Transmission"></p>

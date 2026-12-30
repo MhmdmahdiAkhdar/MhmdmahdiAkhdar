@@ -49,7 +49,7 @@
 <circle cx="68" cy="24" r="5" fill="#4dd6a8" opacity=".9"/>
 <text x="450" y="29" class="mono" font-size="11" fill="#7f8cc2" font-weight="400" text-anchor="middle" letter-spacing="1.2">akhdar@orbit: ~/profile.sys</text>
 <text x="870" y="29" class="mono" font-size="10" fill="#4f5b93" font-weight="400" text-anchor="end">TTY-01</text>
-<text x="40" y="82" class="mono fade" font-size="11" fill="#5eead4" letter-spacing="2" style="animation-delay:.05s">// 01 — IDENTITY</text>
+<text x="40" y="82" class="mono fade" font-size="11" fill="#5eead4" letter-spacing="2" style="animation-delay:.05s">01 — IDENTITY</text>
 <g class="fade" style="animation-delay:.1s"><rect x="738" y="64" width="122" height="26" rx="13" fill="#5eead4" fill-opacity=".08" stroke="#5eead4" stroke-opacity=".5"/><text x="799" y="81" class="mono" font-size="10" fill="#b7fff0" font-weight="400" text-anchor="middle" letter-spacing="1">PORTFOLIO ↗</text></g>
 <text x="40" y="128" class="sans up" font-size="40" fill="#f4f7ff" font-weight="800" letter-spacing="-.5" style="animation-delay:.1s">Mohammad Mahdi Akhdar</text>
 <text x="40" y="156" class="sans up" font-size="18" fill="#9fb0ff" font-weight="600" style="animation-delay:.25s">Frontend / full-stack engineer</text>
