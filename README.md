@@ -1,9 +1,9 @@
 <h1 align="center">Mohammad Mahdi Akhdar</h1>
-<p align="center">Frontend / full-stack engineer</p>
+<p align="center">Full-stack developer</p>
 
 <p align="center">
   <a href="https://mhmdmahdiakhdar.github.io/">
-    <img src="./assets/orbit/hero.svg" width="900" alt="Mohammad Mahdi Akhdar — frontend / full-stack engineer — open portfolio">
+    <img src="./assets/orbit/hero.svg" width="900" alt="Mohammad Mahdi Akhdar — full-stack developer — open portfolio">
   </a>
 </p>
 

@@ -42,21 +42,30 @@
   .line{transform-box:fill-box;transform-origin:0 50%;animation:linegrow .7s cubic-bezier(.2,.8,.2,1) both}
 ]]></style>
 <rect x="1" y="1" width="202" height="132" rx="14" fill="url(#panel)" stroke="#1d2a5c"/>
-<circle cx="41.1" cy="54.6" r="0.6" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.35s;animation-duration:2.4s"/>
-<circle cx="90.6" cy="73.2" r="1.0" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.14s;animation-duration:2.4s"/>
-<circle cx="61.3" cy="65.6" r="1.0" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.43s;animation-duration:2.1s"/>
-<circle cx="69.2" cy="71.5" r="0.6" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.44s;animation-duration:1.9s"/>
-<circle cx="169.6" cy="50.0" r="0.8" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.44s;animation-duration:2.0s"/>
-<circle cx="180.4" cy="60.0" r="0.8" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.16s;animation-duration:2.3s"/>
+<circle cx="38.2" cy="56.3" r="0.7" fill="#5eead4" opacity=".45" class="star" style="animation-delay:0.41s;animation-duration:2.1s"/>
+<circle cx="156.0" cy="61.0" r="0.5" fill="#c7d2ff" opacity=".3" class="star" style="animation-delay:0.43s;animation-duration:2.4s"/>
+<circle cx="22.6" cy="41.3" r="0.7" fill="#c7d2ff" opacity=".45" class="star" style="animation-delay:0.15s;animation-duration:2.4s"/>
+<circle cx="185.4" cy="41.7" r="1.1" fill="#c7d2ff" opacity=".3" class="star" style="animation-delay:0.34s;animation-duration:2.6s"/>
+<circle cx="39.7" cy="39.8" r="0.7" fill="#c7d2ff" opacity=".6" class="star" style="animation-delay:0.16s;animation-duration:1.9s"/>
+<circle cx="53.5" cy="67.3" r="0.7" fill="#5eead4" opacity=".6" class="star" style="animation-delay:0.42s;animation-duration:1.9s"/>
+<circle cx="185.3" cy="60.7" r="1.1" fill="#c7d2ff" opacity=".3" class="star" style="animation-delay:0.27s;animation-duration:2.7s"/>
+<circle cx="187.8" cy="44.2" r="1.1" fill="#c7d2ff" opacity=".3" class="star" style="animation-delay:0.50s;animation-duration:1.7s"/>
+<circle cx="14.5" cy="48.6" r="0.5" fill="#c7d2ff" opacity=".45" class="star" style="animation-delay:0.45s;animation-duration:2.2s"/>
+<circle cx="51.0" cy="77.3" r="0.9" fill="#c7d2ff" opacity=".6" class="star" style="animation-delay:0.24s;animation-duration:1.7s"/>
+<circle cx="46.7" cy="60.5" r="0.7" fill="#5eead4" opacity=".3" class="star" style="animation-delay:0.10s;animation-duration:2.1s"/>
+<circle cx="140.4" cy="66.1" r="1.1" fill="#c7d2ff" opacity=".6" class="star" style="animation-delay:0.52s;animation-duration:2.1s"/>
+<path d="M28 36 L54 46 L40 76 M176 38 L150 48 L166 78" fill="none" stroke="#5eead4" stroke-opacity=".16" stroke-width=".8" class="fade" style="animation-delay:.2s"/>
 <text x="14" y="22" class="mono" font-size="9.5" fill="#5eead4" font-weight="400" letter-spacing="1">STAR 01</text>
 <text x="190" y="22" class="mono" font-size="11" fill="#5eead4" font-weight="400" text-anchor="end">↗</text>
-<ellipse cx="102" cy="62" rx="58" ry="21" fill="none" stroke="#33437f" stroke-width="1" class="fade" style="animation-delay:.1s"/>
-<ellipse cx="102" cy="62" rx="40" ry="14" fill="none" stroke="#2a376c" stroke-width="1" stroke-dasharray="2 5" class="ring" style="animation-delay:.15s"/>
-<g class="fade" style="animation-delay:.12s"><circle cx="102" cy="62" r="26" fill="#5eead4" opacity=".14"/><circle cx="102" cy="62" r="16" fill="#5eead4" opacity=".1"/></g>
-<g class="pop" style="animation-delay:.18s"><circle cx="102" cy="62" r="18" fill="#060a1e" stroke="#5eead4" stroke-width="1.6"/><circle cx="102" cy="62" r="23" fill="none" stroke="#5eead4" stroke-opacity=".4" stroke-width="1"/></g>
-<text x="102" y="67" class="sans pop" font-size="15" fill="#5eead4" font-weight="800" text-anchor="middle" style="animation-delay:.24s">MM</text>
-<circle cx="44" cy="62" r="2.2" fill="#5eead4" opacity=".75" class="fade" style="animation-delay:.4s"/>
-<circle cx="160" cy="62" r="2.2" fill="#5eead4" opacity=".55" class="fade" style="animation-delay:.5s"/>
+<ellipse cx="102" cy="62" rx="62" ry="23" fill="none" stroke="#33437f" stroke-width="1" class="fade" style="animation-delay:.08s"/>
+<ellipse cx="102" cy="62" rx="42" ry="14" fill="none" stroke="#5eead4" stroke-opacity=".35" stroke-width=".9" stroke-dasharray="2 5" class="ring" style="animation-delay:.14s"/>
+<g class="fade" style="animation-delay:.1s"><circle cx="102" cy="62" r="32" fill="#5eead4" opacity=".1"/><circle cx="102" cy="62" r="25" fill="#5eead4" opacity=".16"/></g>
+<g class="pop" style="animation-delay:.16s"><circle cx="102" cy="62" r="21" fill="#070b22" stroke="#5eead4" stroke-width="1.8"/><circle cx="102" cy="62" r="26" fill="none" stroke="#5eead4" stroke-opacity=".45" stroke-width="1"/></g>
+<path d="M102 35 L104.6 40 L110 42.6 L104.6 45.2 L102 50 L99.4 45.2 L94 42.6 L99.4 40 Z" fill="#5eead4" opacity=".85" class="fade" style="animation-delay:.34s"/>
+<text x="102" y="67.5" class="sans pop" font-size="17" fill="#5eead4" font-weight="800" text-anchor="middle" letter-spacing=".5" style="animation-delay:.22s">MM</text>
+<circle cx="40" cy="62" r="2.6" fill="#5eead4" opacity=".85" class="fade" style="animation-delay:.38s"/>
+<circle cx="164" cy="62" r="2.2" fill="#5eead4" opacity=".6" class="fade" style="animation-delay:.48s"/>
+<circle cx="102" cy="39" r="1.7" fill="#ffffff" opacity=".65" class="fade" style="animation-delay:.55s"/>
 <text x="102" y="103" class="sans fade" font-size="15" fill="#f4f7ff" font-weight="700" text-anchor="middle" style="animation-delay:.28s">NEXUS</text>
 <text x="102" y="118" class="mono fade" font-size="9.5" fill="#7f8dc4" text-anchor="middle" style="animation-delay:.36s">TypeScript · C#</text>
 </svg>
