@@ -48,7 +48,7 @@
 <circle cx="54.3" cy="55.3" r="1.0" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.27s;animation-duration:1.9s"/>
 <circle cx="63.3" cy="56.5" r="0.6" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.20s;animation-duration:2.1s"/>
 <circle cx="164.8" cy="37.6" r="0.6" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.11s;animation-duration:2.4s"/>
-<text x="14" y="22" class="mono" font-size="9.5" fill="#9d8cff" font-weight="400" letter-spacing="1">STAR // 07</text>
+<text x="14" y="22" class="mono" font-size="9.5" fill="#9d8cff" font-weight="400" letter-spacing="1">STAR 07</text>
 <text x="190" y="22" class="mono" font-size="11" fill="#9d8cff" font-weight="400" text-anchor="end">↗</text>
 <ellipse cx="102" cy="62" rx="58" ry="21" fill="none" stroke="#33437f" stroke-width="1" class="fade" style="animation-delay:.1s"/>
 <ellipse cx="102" cy="62" rx="40" ry="14" fill="none" stroke="#2a376c" stroke-width="1" stroke-dasharray="2 5" class="ring" style="animation-delay:.15s"/>

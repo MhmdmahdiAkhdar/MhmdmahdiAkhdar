@@ -57,15 +57,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MhmdmahdiAkhdar/Nexus">Nexus</a> ·
-  <a href="https://github.com/ahmadshifo/Aether">Aether</a> ·
-  <a href="https://github.com/Ramykhb/WatchWise">WatchWise</a> ·
-  <a href="https://github.com/Ramykhb/CareConnect">CareConnect</a>
+  Nexus · Aether · WatchWise · CareConnect
 </p>
 
 <p align="center">
-  <a href="https://mhmdmahdiakhdar.github.io/">Portfolio</a> ·
-  <a href="https://github.com/MhmdmahdiAkhdar">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/mohammad-mahdi-akhdar-5576b82a2/">LinkedIn</a> ·
-  <a href="mailto:mohammadmahdiakhdar@gmail.com">Email</a>
+  Portfolio · GitHub · LinkedIn · Email
 </p>
