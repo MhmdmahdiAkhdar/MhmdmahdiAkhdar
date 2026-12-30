@@ -53,8 +53,8 @@
 <ellipse cx="102" cy="62" rx="58" ry="21" fill="none" stroke="#33437f" stroke-width="1" class="fade" style="animation-delay:.1s"/>
 <ellipse cx="102" cy="62" rx="40" ry="14" fill="none" stroke="#2a376c" stroke-width="1" stroke-dasharray="2 5" class="ring" style="animation-delay:.15s"/>
 <g class="fade" style="animation-delay:.12s"><circle cx="102" cy="62" r="26" fill="#ff8a6b" opacity=".14"/><circle cx="102" cy="62" r="16" fill="#ff8a6b" opacity=".1"/></g>
-<path d="M102 46 L107 57 L118 62 L107 67 L102 78 L97 67 L86 62 L97 57 Z" fill="#ff8a6b" stroke="#060a1e" stroke-width="1" class="pop" style="animation-delay:.18s"/>
-<circle cx="102" cy="62" r="2.4" fill="#ffffff" opacity=".9" class="fade" style="animation-delay:.4s"/>
+<g class="pop" style="animation-delay:.18s"><circle cx="102" cy="62" r="18" fill="#060a1e" stroke="#ff8a6b" stroke-width="1.6"/><circle cx="102" cy="62" r="23" fill="none" stroke="#ff8a6b" stroke-opacity=".4" stroke-width="1"/></g>
+<text x="102" y="67" class="sans pop" font-size="15" fill="#ff8a6b" font-weight="800" text-anchor="middle" style="animation-delay:.24s">MM</text>
 <circle cx="44" cy="62" r="2.2" fill="#ff8a6b" opacity=".75" class="fade" style="animation-delay:.4s"/>
 <circle cx="160" cy="62" r="2.2" fill="#ff8a6b" opacity=".55" class="fade" style="animation-delay:.5s"/>
 <text x="102" y="103" class="sans fade" font-size="15" fill="#f4f7ff" font-weight="700" text-anchor="middle" style="animation-delay:.28s">AI-Insites</text>
