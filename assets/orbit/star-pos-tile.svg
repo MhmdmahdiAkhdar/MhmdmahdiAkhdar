@@ -65,6 +65,6 @@
 <path d="M102 51 L105 59 L113 62 L105 65 L102 73 L99 65 L91 62 L99 59 Z" fill="#ffffff" opacity=".9" class="fade" style="animation-delay:.3s"/>
 <circle cx="40" cy="62" r="2.6" fill="#e79a4f" opacity=".85" class="fade" style="animation-delay:.38s"/>
 <circle cx="164" cy="62" r="2.2" fill="#e79a4f" opacity=".6" class="fade" style="animation-delay:.48s"/>
-<text x="102" y="103" class="sans fade" font-size="15" fill="#f4f7ff" font-weight="700" text-anchor="middle" style="animation-delay:.28s">POS-</text>
+<text x="102" y="103" class="sans fade" font-size="15" fill="#f4f7ff" font-weight="700" text-anchor="middle" style="animation-delay:.28s">POS</text>
 <text x="102" y="118" class="mono fade" font-size="9.5" fill="#7f8dc4" text-anchor="middle" style="animation-delay:.36s">Java</text>
 </svg>
