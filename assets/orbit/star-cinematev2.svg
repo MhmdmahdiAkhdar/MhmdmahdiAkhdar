@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="134" viewBox="0 0 204 134" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#040614"/>
+    <stop offset=".55" stop-color="#070b22"/>
+    <stop offset="1" stop-color="#0b0922"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#080d25"/>
+    <stop offset="1" stop-color="#060a1e"/>
+  </linearGradient>
+  <radialGradient id="coreGlow">
+    <stop offset="0" stop-color="#5eead4" stop-opacity=".45"/>
+    <stop offset=".55" stop-color="#5eead4" stop-opacity=".1"/>
+    <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="stripClip"><rect x="40" y="196" width="820" height="36" rx="9"/></clipPath>
+  <clipPath id="heroClip"><rect x="1" y="1" width="898" height="246" rx="18"/></clipPath>
+</defs>
+<style><![CDATA[
+  .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+  .mono{font-family:'Cascadia Code','SF Mono',Consolas,Menlo,monospace}
+  @keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes pop{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.35)}100%{opacity:1;transform:scale(1)}}
+  @keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes typeout{from{transform:translateX(0)}to{transform:translateX(372px)}}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  @keyframes star{0%{opacity:0}20%{opacity:.9}45%{opacity:.28}70%{opacity:.8}100%{opacity:.45}}
+  @keyframes ringdraw{from{opacity:0;stroke-dashoffset:160}to{opacity:1;stroke-dashoffset:0}}
+  @keyframes linegrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  .up{animation:up .6s cubic-bezier(.2,.7,.2,1) both}
+  .fade{animation:fade .6s ease both}
+  .pop{transform-box:fill-box;transform-origin:center;animation:pop .65s cubic-bezier(.2,.8,.2,1) both}
+  .ln{animation:draw .8s cubic-bezier(.3,.7,.3,1) both}
+  .bar{transform-box:fill-box;transform-origin:0 50%;animation:grow .95s cubic-bezier(.2,.8,.2,1) both}
+  .cover{animation:typeout 1.05s steps(36,end) both}
+  .caret{animation:blink .9s linear 3 both}
+  .star{animation:star 2.2s ease-in-out both}
+  .ring{animation:ringdraw 1.1s ease both}
+  .line{transform-box:fill-box;transform-origin:0 50%;animation:linegrow .7s cubic-bezier(.2,.8,.2,1) both}
+]]></style>
+<rect x="1" y="1" width="202" height="132" rx="14" fill="url(#panel)" stroke="#1d2a5c"/>
+<circle cx="116.0" cy="40.5" r="1.0" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.42s;animation-duration:2.2s"/>
+<circle cx="130.1" cy="41.6" r="0.6" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.42s;animation-duration:2.2s"/>
+<circle cx="150.7" cy="47.8" r="0.8" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.12s;animation-duration:2.0s"/>
+<circle cx="31.3" cy="71.6" r="0.8" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.17s;animation-duration:2.4s"/>
+<circle cx="57.1" cy="72.7" r="0.8" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.17s;animation-duration:2.1s"/>
+<circle cx="68.3" cy="36.0" r="1.0" fill="#c7d2ff" opacity=".35" class="star" style="animation-delay:0.34s;animation-duration:2.3s"/>
+<text x="14" y="22" class="mono" font-size="9.5" fill="#f1e05a" font-weight="400" letter-spacing="1">STAR // 02</text>
+<text x="190" y="22" class="mono" font-size="11" fill="#f1e05a" font-weight="400" text-anchor="end">↗</text>
+<ellipse cx="102" cy="62" rx="58" ry="21" fill="none" stroke="#33437f" stroke-width="1" class="fade" style="animation-delay:.1s"/>
+<ellipse cx="102" cy="62" rx="40" ry="14" fill="none" stroke="#2a376c" stroke-width="1" stroke-dasharray="2 5" class="ring" style="animation-delay:.15s"/>
+<g class="fade" style="animation-delay:.12s"><circle cx="102" cy="62" r="26" fill="#f1e05a" opacity=".14"/><circle cx="102" cy="62" r="16" fill="#f1e05a" opacity=".1"/></g>
+<path d="M102 46 L107 57 L118 62 L107 67 L102 78 L97 67 L86 62 L97 57 Z" fill="#f1e05a" stroke="#060a1e" stroke-width="1" class="pop" style="animation-delay:.18s"/>
+<circle cx="102" cy="62" r="2.4" fill="#ffffff" opacity=".9" class="fade" style="animation-delay:.4s"/>
+<circle cx="44" cy="62" r="2.2" fill="#f1e05a" opacity=".75" class="fade" style="animation-delay:.4s"/>
+<circle cx="160" cy="62" r="2.2" fill="#f1e05a" opacity=".55" class="fade" style="animation-delay:.5s"/>
+<text x="102" y="103" class="sans fade" font-size="15" fill="#f4f7ff" font-weight="700" text-anchor="middle" style="animation-delay:.28s">cinematev2</text>
+<text x="102" y="118" class="mono fade" font-size="9.5" fill="#7f8dc4" text-anchor="middle" style="animation-delay:.36s">JavaScript · EJS</text>
+</svg>
